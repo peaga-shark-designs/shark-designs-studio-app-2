@@ -1,0 +1,6 @@
+{
+  "name": "Shark Designs — Studio ERP & Operations",
+  "description": "Plataforma interna de gestão ERP, CRM, Orçamentos, Produção Kanban e Copiloto IA para a Shark Designs — FiveM & Discord Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
